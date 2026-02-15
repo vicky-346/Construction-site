@@ -1,0 +1,158 @@
+/* Mobile Responsive Styles for Home (CSS Modules compatible) */
+/* Using :global() to target module-hashed class names */
+
+@media (max-width: 1024px) {
+  :global(.statsBar) {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px 15px;
+    margin-top: -40px;
+  }
+
+  :global(.statBox) {
+    padding: 25px 20px;
+    min-width: 160px;
+    flex: 1 1 40%;
+  }
+
+  :global(.sectorsGrid),
+  :global(.testimonialsGrid),
+  :global(.clientsGrid) {
+    padding: 0 15px;
+  }
+
+  :global(.sectorCard) {
+    min-width: 160px;
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  :global(.hero) {
+    height: 450px;
+  }
+
+  :global(.heroOverlay) {
+    padding: 40px 20px;
+    max-width: 100%;
+    width: 85%;
+  }
+
+  :global(.heroHeading) {
+    font-size: 2.2rem;
+  }
+
+  :global(.heroSubHeading) {
+    font-size: 1.15rem;
+  }
+
+  :global(.ctaButton) {
+    padding: 14px 32px;
+    font-size: 1.15rem;
+  }
+
+  :global(.statBox) {
+    flex: 1 1 45%;
+  }
+
+  :global(.statBox) h3 {
+    font-size: 2.2rem;
+  }
+
+  :global(.sectorsSection),
+  :global(.testimonialsSection),
+  :global(.clientsSection),
+  :global(.contactSection) {
+    padding: 40px 15px 30px 15px;
+    margin: 20px auto;
+    border-radius: 20px;
+  }
+
+  :global(.sectorsSection) h2,
+  :global(.testimonialsSection) h2,
+  :global(.clientsSection) h2,
+  :global(.contactSection) h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+  }
+
+  :global(.sectorCard),
+  :global(.testimonialCard) {
+    min-width: 140px;
+    max-width: 100%;
+    flex: 1 1 45%;
+    padding: 25px 20px;
+  }
+
+  :global(.contactGrid) {
+    gap: 30px;
+  }
+
+  :global(.contactGrid)>div {
+    min-width: 220px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  :global(.hero) {
+    height: 400px;
+  }
+
+  :global(.heroOverlay) {
+    padding: 30px 15px;
+    width: 90%;
+  }
+
+  :global(.heroHeading) {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+  }
+
+  :global(.heroSubHeading) {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  :global(.ctaButton) {
+    padding: 12px 28px;
+    font-size: 1.05rem;
+  }
+
+  :global(.statsBar) {
+    gap: 15px;
+    margin-top: -30px;
+  }
+
+  :global(.statBox) {
+    padding: 20px 15px;
+    flex: 1 1 100%;
+    min-width: unset;
+  }
+
+  :global(.sectorsGrid),
+  :global(.testimonialsGrid),
+  :global(.clientsGrid) {
+    gap: 20px;
+  }
+
+  :global(.sectorCard),
+  :global(.testimonialCard),
+  :global(.clientCard) {
+    padding: 20px 15px;
+    flex: 1 1 100%;
+    min-width: unset;
+  }
+
+  :global(.testimonialCard) {
+    padding: 25px 18px;
+  }
+
+  :global(.testimonialQuote) {
+    font-size: 1rem;
+  }
+
+  :global(.contactGrid)>div {
+    padding: 20px;
+  }
+}
